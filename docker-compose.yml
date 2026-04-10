@@ -1,0 +1,19 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    environment:
+      PORT: ${PORT}
+      CLIENT_ORIGINS: ${CLIENT_ORIGINS}
+    ports:
+      - "${API_HOST_PORT:-4001}:4001"
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: ${VITE_API_URL}
+    depends_on:
+      - backend
+    ports:
+      - "${FRONTEND_HOST_PORT:-3000}:80"

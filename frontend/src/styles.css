@@ -1,0 +1,26 @@
+:root {
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  color: #172b4d;
+  background: #f4f5f7;
+  transition:
+    background 200ms ease,
+    color 200ms ease;
+}
+
+html[data-theme="dark"] body {
+  color: #b6c2cf;
+  background: #1d2125;
+}
+
+#root {
+  min-height: 100vh;
+}
